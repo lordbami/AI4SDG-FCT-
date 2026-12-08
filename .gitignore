@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Generated inference output
+predictions.json
+
+# Large/private source data and trained artifacts: store through approved channels.
+dataset/raw/
+dataset/private/
+models/*.onnx
